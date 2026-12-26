@@ -1,0 +1,13 @@
+{
+  "compilerOptions": {
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "esModuleInterop": true,
+    "strict": true,
+    "baseUrl": "..",
+    "ignoreDeprecations": "6.0",
+    "paths": { "@/*": ["./*"] }
+  },
+  "include": ["../**/*.ts", "../**/*.tsx"]
+}
